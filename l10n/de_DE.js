@@ -35,6 +35,11 @@ OC.L10N.register(
     "No applications authorized." : "Keine Anwendungen autorisiert.",
     "Are you sure you want to delete this item?" : "Möchten Sie das Objekt wirklich löschen?",
     "Switch user" : "Benutzer wechseln",
-    "You are logged in as %s but the application requested access for user %s." : "Sie sind als %s angemeldet, die Anwendung benötigt aber Zugriff auf den Benutzer %s."
+    "You are logged in as %s but the application requested access for user %s." : "Sie sind als %s angemeldet, die Anwendung benötigt aber Zugriff auf den Benutzer %s.",
+    "Client id is unknown" : "Die Client-ID ist unbekannt.",
+    "Yes" : "Ja",
+    "No" : "Nein",
+    "Delete" : "Löschen",
+    "Revoke authorization" : "Zugriff widerrufen"
 },
 "nplurals=2; plural=(n != 1);");
